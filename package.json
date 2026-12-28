@@ -76,7 +76,7 @@
     "usedosbox": "^1.0.12",
     "usehooks-ts": "^3.1.1",
     "uuid": "^14.0.2",
-    "vercel": "^58.11.0",
+    "vercel": "^69.10.0",
     "vite-convert-images": "^1.0.3",
     "vite-plugin-image-optimizer": "^2.0.3",
     "zod": "^4.5.2"
