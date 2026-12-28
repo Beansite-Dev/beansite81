@@ -15,10 +15,10 @@ export interface IWindowSymbols{
   search:string;
 };
 export const WindowSymbols:IWindowSymbols={
-  //🗙︎🗕🗖︎🗗︎
+  //🗙︎ 1F5D5:🗕 1F5D6:🗖︎ 🗗︎ 
   close:"🗙︎",
-  min:"🗕",
-  max:"🗖︎",
+  min:"\u{1F5D5}",
+  max:"\u{1F5D6}",
   unmax:"🗗︎",
   search:"⌕",
 };
